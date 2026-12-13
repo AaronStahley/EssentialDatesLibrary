@@ -13,6 +13,6 @@ jobs:
       - uses: actions/setup-dotnet@v6
         with:
           dotnet-version: 10.0.x
-      - run: dotnet restore src/EssentialDates.sln
-      - run: dotnet build src/EssentialDates.sln --no-restore --configuration Release
-      - run: dotnet test src/EssentialDates.sln --no-build --configuration Release
+      - run: dotnet restore src/EssentialDates.slnx
+      - run: dotnet build src/EssentialDates.slnx --no-restore --configuration Release
+      - run: dotnet test src/EssentialDates.slnx --no-build --configuration Release

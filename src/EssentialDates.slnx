@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="EssentialDates/EssentialDates.csproj" />
+  <Project Path="EssentialDatesTests/EssentialDatesTests.csproj" />
+</Solution>
