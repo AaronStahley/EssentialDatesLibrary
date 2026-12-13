@@ -8,7 +8,7 @@
 
   <PropertyGroup>
     <PackageId>EssentialDates</PackageId>
-    <Version>1.1.0</Version>
+    <Version>2.0.0</Version>
     <Authors>Aaron Stahley</Authors>
     <Description>DateTime extensions for U.S. federal holidays (with observed-date rules) and business day calculations.</Description>
     <PackageTags>date;datetime;holiday;federal-holiday;business-day</PackageTags>
