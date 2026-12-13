@@ -2,7 +2,7 @@
 
 [![Build](https://github.com/AaronStahley/EssentialDatesLibrary/actions/workflows/ci.yml/badge.svg)](https://github.com/AaronStahley/EssentialDatesLibrary/actions/workflows/ci.yml)
 
-`DateTime` extension methods for U.S. federal holidays and business day calculations. Targets .NET 8.
+`DateTime` extension methods for U.S. federal holidays and business day calculations. Targets .NET 10.
 
 ## Usage
 
